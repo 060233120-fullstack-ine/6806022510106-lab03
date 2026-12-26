@@ -96,8 +96,8 @@ export default function App() {
       </div>
       {open && <AddForm onAdd={handleAdd} />}
       {message && <p role="alert">{message}</p>}
-      <EquipmentList items={items} onBorrow={handleBorrow} onReturn={handleReturn} onRemove={handleRemove} />
-      <span>มีอุปกรณ์ {items.length} รายการ · ว่าง {free}</span>
+      {open && <EquipmentList items={items} onBorrow={handleBorrow} onReturn={handleReturn} onRemove={handleRemove} />}
+      {open && <span>มีอุปกรณ์ {items.length} รายการ · ว่าง {free}</span>}
     </main>
   );
 }
